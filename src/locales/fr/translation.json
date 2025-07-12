@@ -1,0 +1,22 @@
+{
+  "success": "Succès",
+  "error": "Erreur",
+  "user_registered": "Utilisateur enregistré avec succès.",
+  "login_success": "Connexion réussie.",
+  "user_not_found": "Utilisateur non trouvé.",
+  "invalid_credentials": "Email ou mot de passe invalide.",
+  "password_updated": "Mot de passe mis à jour avec succès.",
+  "employee_created": "Employé créé avec succès.",
+  "employee_not_found": "Employé non trouvé.",
+  "payroll_created": "Paie créée avec succès.",
+  "leave_requested": "Demande de congé soumise.",
+  "leave_approved": "Congé approuvé.",
+  "leave_rejected": "Congé rejeté.",
+  "announcement_created": "Annonce créée avec succès.",
+  "document_expiring": "Un document expire bientôt.",
+  "data_export": "Exportation des données utilisateur.",
+  "data_anonymized": "Données utilisateur anonymisées.",
+  "account_deleted": "Compte utilisateur supprimé.",
+  "report _generated":"raport ",
+  "uesr_enrolled":"compte enrollment"
+}

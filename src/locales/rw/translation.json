@@ -1,0 +1,20 @@
+{
+  "success": "Byagenze neza",
+  "error": "Ikosa",
+  "user_registered": "Umukoresha yiyandikishije neza.",
+  "login_success": "Kwinjira byagenze neza.",
+  "user_not_found": "Umukoresha ntabonetse.",
+  "invalid_credentials": "Imeyili cyangwa ijambo ry'ibanga si byo.",
+  "password_updated": "Ijambo ry'ibanga ryavuguruwe neza.",
+  "employee_created": "Umukozi yashyizweho neza.",
+  "employee_not_found": "Umukozi ntabonetse.",
+  "payroll_created": "Umushahara wakozwe neza.",
+  "leave_requested": "Gusaba ikiruhuko byoherejwe.",
+  "leave_approved": "Ikiruhuko cyemejwe.",
+  "leave_rejected": "Ikiruhuko cyanzwe.",
+  "announcement_created": "Itangazo ryashyizweho neza.",
+  "document_expiring": "Inyandiko igiye kurangira vuba.",
+  "data_export": "Kohereza amakuru y'umukoresha.",
+  "data_anonymized": "Amakuru y'umukoresha yahinduwe ibanga.",
+  "account_deleted": "Konti y'umukoresha yasibwe."
+}

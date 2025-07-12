@@ -1,0 +1,22 @@
+{
+  "success": "Success",
+  "error": "Error",
+  "user_registered": "User registered successfully.",
+  "login_success": "Login successful.",
+  "user_not_found": "User not found.",
+  "invalid_credentials": "Invalid email or password.",
+  "password_updated": "Password updated successfully.",
+  "employee_created": "Employee created successfully.",
+  "employee_not_found": "Employee not found.",
+  "payroll_created": "Payroll created successfully.",
+  "leave_requested": "Leave request submitted.",
+  "leave_approved": "Leave approved.",
+  "leave_rejected": "Leave rejected.",
+  "announcement_created": "Announcement created successfully.",
+  "document_expiring": "A document is expiring soon.",
+  "data_export": "User data export.",
+  "data_anonymized": "User data anonymized.",
+  "account_deleted": "User account deleted.",
+  "report _generated":"report generated suceessfully",
+  "uesr_enrolled":"User enrolled successfully"
+}
